@@ -1,0 +1,202 @@
+body {
+  
+  font-family: "Poppins", sans-serif;
+}
+
+:root{
+  --text-color-positive-down: 0 51 40;
+}
+
+
+
+.icons h1{
+      font-size: 24px;
+    font-weight: 600;
+}
+
+
+.infinitynav ul li a{
+color:black;
+font-size: 16px;
+line-height: 24px;
+font-family: Arial, Helvetica, sans-serif;
+list-style-type: none;
+}
+
+.infinitynav ul{
+  list-style-type: none;
+  
+      gap: 26px;
+}
+
+ .infinitynav{
+    margin-left: 63PX;
+    margin-top: 30px;
+  }
+
+
+  .herosection .heading p{
+        padding-top: 26px;
+  }
+
+  .pitch-section{
+        position: relative;
+    left: -333px;
+    top: 142px;
+  }
+
+  .pitch-section-btn{
+    background-color: black;
+    color: white;
+        margin-left: 277px;
+    margin-top: 41px;
+        font-weight: 600;
+            width: 127px;
+    height: 54px;
+  }
+
+
+  .restriction{
+        font-size: 12px;
+        color: black;
+            margin-left: 204px;
+    margin-top: 42px;
+  }
+
+
+
+
+
+   .btnandlinksection a{
+        padding: 59px;
+    margin-top: 5px;
+    position: relative;
+    top: 21px;
+    font-size: 16px;
+    font-weight: 500;
+    color: black;
+    text-decoration: underline;
+  }
+
+
+.herosection1pitch  {
+        margin-top: 328px;
+  }
+
+
+  .spancolor{
+    color:navy
+    
+  }
+
+
+
+
+
+     .btnandlinkherosection1 a{
+        padding: 13px;
+    margin-top: 5px;
+    position: relative;
+    top: 21px;
+    font-size: 16px;
+    font-weight: 500;
+    color: black;
+    text-decoration: underline;
+  }
+
+
+  .pitch-herosection1-btn{
+    background-color: black;
+    color: white;
+        margin-left: 277px;
+    margin-top: 41px;
+        font-weight: 600;
+            width: 127px;
+    height: 54px;
+  }
+
+
+ .btnandlinkherosection1{
+
+      margin-left: 143px;
+ }
+
+
+
+ .cards img{
+ width: 220px;
+ height: 330px;
+ }
+
+ .cards h1{
+  font-size: 16px;
+  font-weight: 600;
+  padding-left: 77px;
+    margin-top: -55px;
+ }
+
+
+
+ .herosection2heading p{
+
+  font-size: 12px;
+      margin-top: 33px;
+    margin-bottom: 60px;
+
+ }
+ 
+  .herosection3 h1{
+    margin-top: 60px;
+}
+
+ .herosection3 .btnlist ul li a{
+        color: black;
+        font-size: 16px;
+        font-weight: 600;
+
+ }
+
+
+ .herosection3 .btnlist ul{
+list-style-type: none;
+gap: 24px;
+display: flex;
+
+margin-top: 48px;
+    margin-left: 504px;
+ }
+
+
+
+
+
+
+   .btnandlinkherosection3 a{
+        padding: 13px;
+    margin-top: 5px;
+    position: relative;
+    top: 21px;
+    font-size: 16px;
+    font-weight: 500;
+    color: black;
+    text-decoration: underline;
+  }
+
+
+
+  .pitch-herosection3-btn{
+    background-color:gray;
+    color: white;
+        margin-left: 277px;
+    margin-top: 41px;
+        font-weight: 600;
+            width: 127px;
+    height: 54px;
+  }
+
+
+
+  .upperdivherosection3 .leftdiv{
+        margin-top: 115px;
+        
+  }

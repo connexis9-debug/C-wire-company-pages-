@@ -1,0 +1,426 @@
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --text-color-positive-down: 0 51 40;
+}
+
+.icons h1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.infinitynav ul li a {
+  color: black;
+  font-size: 16px;
+  line-height: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  list-style-type: none;
+}
+
+.infinitynav ul {
+  list-style-type: none;
+
+  gap: 26px;
+}
+
+.infinitynav {
+  margin-left: 63px;
+  margin-top: 30px;
+}
+
+.bgherosection {
+  background-image: url(images/JuneNextGen_5Yr-Lifestyle_Overlap_Desktop-new.avif);
+  width: 1392.8px;
+  height: 473.2px;
+  border-radius: 10px;
+  margin-left: 47px;
+  margin-top: 32px;
+  background-size: cover;
+}
+
+.herosection .heading p {
+  padding-top: 26px;
+}
+
+.herosection .heading p a span {
+  text-decoration: underline;
+}
+
+.herosection .heading p a {
+  margin-left: 10px;
+}
+
+.herosection .heading p span {
+  font-weight: 600;
+}
+.herosection .heading h1 {
+  font-size: 36px;
+  font-weight: 600;
+}
+
+.pitch-section {
+  position: relative;
+  left: -333px;
+  top: 38px;
+}
+
+.pitch-section h2 {
+  font-size: 39px;
+  font-weight: 700;
+  color: #5a23b9;
+  margin-bottom: 14px;
+}
+
+.pitch-section p {
+  font-weight: 700;
+}
+
+.pitch-section h3 {
+  font-weight: 900;
+  font-size: 34px;
+}
+
+.btnandlinksection {
+  margin-left: 422px;
+  margin-top: -95px;
+}
+
+.pitch-section-btn {
+  background-color: black;
+  color: white;
+  margin-left: 277px;
+  margin-top: 41px;
+  font-weight: 600;
+  width: 127px;
+  height: 54px;
+}
+
+.restriction {
+  font-size: 12px;
+  color: black;
+  margin-left: 204px;
+  margin-top: 31px;
+}
+
+.btnandlinksection a {
+  padding: 59px;
+  margin-top: 5px;
+  position: relative;
+  top: 21px;
+  font-size: 16px;
+  font-weight: 500;
+  color: black;
+  text-decoration: underline;
+  left: -45px;
+}
+
+.bgherosection1 {
+  background-image: url(images/JuneNextGen_1Yr-BG_Desktop.avif);
+  width: 1392px;
+  height: 379px;
+  margin-left: -129px;
+  margin-top: -287px;
+}
+
+.herosection1 h2 {
+  font-weight: 700;
+  padding-top: 76px;
+}
+
+.herosection1 h3 {
+  font-weight: 700;
+}
+
+.herosection1 p {
+  font-size: 12px;
+  margin-top: 28px;
+}
+
+.herosection1pitch {
+  margin-top: 328px;
+}
+
+.spancolor {
+  color: #5a23b9;
+}
+
+.greybackgroundcards {
+  width: 327px;
+  height: 206px;
+  background-image: url(images/greyback.avif);
+  border-radius: 10px;
+  margin-left: 17px;
+  margin-top: -43px;
+  border: 1px solid grey;
+}
+
+.greybackgroundcards p {
+  font-size: 20px;
+  font-weight: 600;
+  color: #3d1881;
+  width: 182px;
+  height: 78px;
+  position: relative;
+  left: 67px;
+  top: 48px;
+}
+
+.herosectionunknown2 h1 {
+  font-size: 26px;
+  font-weight: 900;
+  color: white;
+  background-color: #5a23b9;
+  width: 446px;
+  height: 44px;
+  text-align: center;
+  padding-top: 7px;
+  font-family: serif;
+}
+
+.headingsectionunknown2 {
+  margin-top: 140px;
+}
+
+.cardherosectionunknown2 {
+  width: 448px;
+  height: 508px;
+  border-radius: 10px;
+  border: 1px solid #5a23b9;
+  margin-top: 36px;
+}
+
+.cardherosectionunknown2 h2 {
+  font-size: 70px;
+  font-family: emoji;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 52px;
+}
+
+.cardherosectionunknown2 p {
+  font-size: 12px;
+  margin-left: 153px;
+}
+
+.headingsectionunknown2 h3 {
+  font-weight: 900;
+  font-size: 30px;
+}
+
+.buttoncolor {
+  background-color: #3d1881;
+  color: white;
+  font-weight: 600;
+  width: 81px;
+  height: 47px;
+  margin-top: 12px;
+  margin-left: 170px;
+}
+
+.tick-list {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 68px;
+  margin-top: 48px;
+}
+
+.tick-list li {
+  position: relative;
+  padding-left: 24px;
+  margin-bottom: 8px;
+}
+
+.tick-list li::before {
+  content: "✔";
+  color: green;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.cardherosectionunknown3 {
+  width: 448px;
+  height: 718px;
+  background-color: rgb(239, 239, 239);
+  border-radius: 10px;
+  margin-top: 162px;
+  margin-bottom: 108px;
+}
+
+.cardherosectionunknown3 h1 {
+  background-color: #5a23b9;
+  color: white;
+  margin: 120px;
+  position: relative;
+  top: 65px;
+}
+
+.xfinity-questions h3 {
+  margin-bottom: 8px;
+  color: #5a37b4;
+  font-size: 30px;
+  font-weight: 700;
+  padding-left: 60px;
+}
+
+.xfinity-questions p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+  padding: 102px;
+  position: relative;
+  top: -57px;
+}
+
+.xfinity-upgrade-section h3 {
+  margin-bottom: -30px;
+  color: #5a37b4;
+  font-size: 30px;
+  font-weight: 700;
+
+  padding-top: 88px;
+  padding-left: 100px;
+  padding-right: 83px;
+}
+
+.xfinity-upgrade-section p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+  padding: 102px;
+  position: relative;
+  top: -57px;
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.xfinity-device-load h3 {
+  margin-bottom: -30px;
+  color: #5a37b4;
+  font-size: 30px;
+  font-weight: 700;
+
+  padding-top: 88px;
+  padding-left: 100px;
+  padding-right: 83px;
+}
+
+.xfinity-device-load p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+  padding: 102px;
+  position: relative;
+  top: -57px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 20px 0;
+}
+
+.btnandlinkherosection1 a {
+  padding: 13px;
+  margin-top: 5px;
+  position: relative;
+  top: 21px;
+  font-size: 16px;
+  font-weight: 500;
+  color: black;
+  text-decoration: underline;
+}
+
+.lightcolorbutton {
+  color: #5a23b9;
+  background-color: gainsboro;
+  border-radius: 10px;
+}
+
+.pitch-herosection1-btn {
+  background-color: black;
+  color: white;
+  margin-left: 277px;
+  margin-top: 41px;
+  font-weight: 600;
+  width: 127px;
+  height: 54px;
+}
+
+.btnandlinkherosection1 {
+  margin-left: 255px;
+}
+
+.cards img {
+  width: 220px;
+  height: 330px;
+}
+
+.cards h1 {
+  font-size: 16px;
+  font-weight: 600;
+  padding-left: 77px;
+  margin-top: -55px;
+}
+
+.herosection2heading p {
+  font-size: 12px;
+  margin-top: 33px;
+  margin-bottom: 60px;
+}
+
+.herosection3 h1 {
+  margin-top: 60px;
+  font-weight: 600;
+}
+
+.herosection3 .btnlist ul li a {
+  color: black;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.herosection3 .btnlist ul {
+  list-style-type: none;
+  gap: 24px;
+  display: flex;
+
+  margin-top: 48px;
+  margin-left: 504px;
+}
+
+.btnandlinkherosection3 a {
+  padding: 13px;
+  margin-top: 5px;
+  position: relative;
+  top: 21px;
+  font-size: 16px;
+  font-weight: 500;
+          color: black;
+          text-decoration: underline;
+        }
+
+.pitch-herosection3-btn {
+  background-color: gray;
+  color: white;
+  margin-left: 277px;
+  margin-top: 41px;
+  font-weight: 600;
+  width: 127px;
+  height: 54px;
+}
+
+.upperdivherosection3 .leftdiv {
+  margin-top: 115px;
+  background-image: url(images/LOBTab-XM_WiFiBooming_Desktop.avif);
+  background-size: cover;
+ 
+}
+.upperdivherosection3 .rightdiv{
+  background-image: url(images/LOBTab-XM_iPhone16_Desktop.avif);
+  background-size: cover;
+}
